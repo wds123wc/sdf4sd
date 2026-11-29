@@ -27,13 +27,22 @@
     {
       "type": "vless",
       "tag": "🇫🇮 芬兰 (Finland) 02 - xiaohe",
-      "server": "89.167.80.209",
-      "server_port": 443,
-      "uuid": "87bd811a-09d0-4eb8-a391-2d3b739ab4c3",
+      "server": "144.31.119.115",
+      "server_port": 4443,
+      "uuid": "a7c34591-cc3c-49fb-a270-6f4ef8e12de3",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "edge-test-01.arrowinout.com",
-        "insecure": false
+        "server_name": "bobaibiba.site",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "s4PV1QA4WKqHma7AKJDTzzv5fJLg3b2BtmPVdk_0Qyg",
+          "short_id": "b6e0c5d0f2d5f45d"
+        }
       }
     },
     {
