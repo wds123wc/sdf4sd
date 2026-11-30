@@ -5,48 +5,34 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇩🇪 德国 (Germany) 01 - xiaohe
-  server: 18.171.166.6
-  port: 443
-  udp: true
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
-- name: 🇩🇪 德国 (Germany) 02 - xiaohe
-  server: 8.211.56.98
-  port: 443
-  udp: true
-  type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-- name: 🇩🇪 德国 (Germany) 03 - xiaohe
-  server: 185.176.204.18
-  port: 19999
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇩🇪 德国 (Germany) 04 - xiaohe
-  server: 178.162.254.38
-  port: 8388
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: itzvpn@321
-- name: 🇩🇪 德国 (Germany) 05 - xiaohe
   server: 193.108.116.98
   port: 19999
   udp: true
   type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-- name: 🇩🇪 德国 (Germany) 06 - xiaohe
-  server: 146.70.20.147
-  port: 8080
+- name: 🇩🇪 德国 (Germany) 02 - xiaohe
+  server: 185.176.204.18
+  port: 19999
   udp: true
   type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: 🇩🇪 德国 (Germany) 07 - xiaohe
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+- name: 🇩🇪 德国 (Germany) 03 - xiaohe
+  server: 185.226.172.8
+  port: 8008
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: XKFKl2rULjIp74
+- name: 🇩🇪 德国 (Germany) 04 - xiaohe
+  server: 18.171.166.6
+  port: 443
+  udp: true
+  type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: Cg2Dw4OhdBZhqbeO9ZTA3g/Gk/AvsrYZGhAJeGnQIx4=
+- name: 🇩🇪 德国 (Germany) 05 - xiaohe
   server: 94.130.237.57
   port: 27154
   udp: true
@@ -57,24 +43,14 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: Telegram=@AmyraxVPN
-- name: 🇩🇪 德国 (Germany) 08 - xiaohe
-  server: 216.106.187.170
-  port: 443
-  udp: true
-  type: vless
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  tls: true
-  servername: kuruish.org
-  skip-cert-verify: false
-  client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 09 - xiaohe
-  server: 57.129.113.16
-  port: 8388
+- name: 🇩🇪 德国 (Germany) 06 - xiaohe
+  server: 146.70.20.147
+  port: 8080
   udp: true
   type: ss
-  cipher: chacha20-ietf-poly1305
-  password: NcAXc0UZI6yQJE1p8QmOv8
-- name: 🇩🇪 德国 (Germany) 10 - xiaohe
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇩🇪 德国 (Germany) 07 - xiaohe
   server: 193.108.117.61
   port: 1270
   udp: true
@@ -85,6 +61,37 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇩🇪 德国 (Germany) 08 - xiaohe
+  server: 169.150.210.233
+  port: 8080
+  udp: true
+  type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+- name: 🇩🇪 德国 (Germany) 09 - xiaohe
+  server: 9.247.23.209
+  port: 443
+  udp: true
+  type: vless
+  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+  servername: mother-earth.fyi
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 10 - xiaohe
+  server: 9.247.23.209
+  port: 443
+  udp: true
+  type: vless
+  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
+  servername: mother-earth.fyi
+  client-fingerprint: chrome
 - name: 🇩🇪 德国 (Germany) 11 - xiaohe
   server: 9.247.23.209
   port: 443
@@ -98,98 +105,24 @@ proxies:
   servername: mother-earth.fyi
   client-fingerprint: chrome
 - name: 🇩🇪 德国 (Germany) 12 - xiaohe
-  server: 9.247.23.209
+  server: 216.106.187.170
   port: 443
   udp: true
   type: vless
-  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
-  flow: xtls-rprx-vision
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
   tls: true
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-  servername: mother-earth.fyi
+  servername: kuruish.org
+  skip-cert-verify: false
   client-fingerprint: chrome
 - name: 🇩🇪 德国 (Germany) 13 - xiaohe
-  server: 9.247.23.209
-  port: 443
-  udp: true
-  type: vless
-  uuid: b9bfa54d-bc44-4592-a6d6-89a9665d286f
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: SbVKOEMjK0sIlbwg4akyBg5mL5KZwwB-ed4eEE7YnRc
-  servername: mother-earth.fyi
-  client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 14 - xiaohe
   server: 135.126.21.107
   port: 443
   udp: true
   type: hysteria2
   password: 6ac6d17d-040c-4fab-940e-8f5d72c3fed6
   sni: de2-balance.rezproffx.ru
-  skip-cert-verify: true
-- name: 🇩🇪 德国 (Germany) 15 - xiaohe
-  server: 169.150.210.233
-  port: 8080
-  udp: true
-  type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-- name: 🇩🇪 德国 (Germany) 16 - xiaohe
-  server: 135.126.21.106
-  port: 443
-  udp: true
-  type: hysteria2
-  password: 6ac6d17d-040c-4fab-940e-8f5d72c3fed6
-  sni: de1-balance.rezproffx.ru
   skip-cert-verify: false
-- name: 🇩🇪 德国 (Germany) 17 - xiaohe
-  server: 153.56.229.218
-  port: 443
-  udp: true
-  type: vless
-  uuid: 26843758-24de-4f76-b5d0-624038e353c4
-  tls: true
-  reality-opts:
-    public-key: 3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE
-    short-id: e572b6579ea525d4
-  servername: 71b840t.de7.h1clayd.click
-  client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 18 - xiaohe
-  server: 185.226.172.8
-  port: 8008
-  udp: true
-  type: ss
-  cipher: aes-256-gcm
-  password: XKFKl2rULjIp74
-- name: 🇩🇪 德国 (Germany) 19 - xiaohe
-  server: 177.3.221.248
-  port: 443
-  udp: true
-  type: vless
-  uuid: 1d1eda2e-0bd7-4478-877b-1c5425c6c4dd
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38
-    short-id: 8f3c6e2a1b5d4f09
-  servername: tradingview.com
-  client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 20 - xiaohe
-  server: 188.225.74.36
-  port: 443
-  udp: true
-  type: vless
-  uuid: 59053de5-a704-4cd5-b595-4298745f1fe4
-  tls: true
-  servername: kk-22542220.testkknegr.online
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: vlgrpc
-- name: 🇩🇪 德国 (Germany) 21 - xiaohe
+- name: 🇩🇪 德国 (Germany) 14 - xiaohe
   server: 91.107.185.86
   port: 16893
   udp: true
@@ -201,7 +134,19 @@ proxies:
     short-id: 849711f2b99d1176
   servername: play.google.com
   client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 22 - xiaohe
+- name: 🇩🇪 德国 (Germany) 15 - xiaohe
+  server: 153.56.229.218
+  port: 443
+  udp: true
+  type: vless
+  uuid: 26843758-24de-4f76-b5d0-624038e353c4
+  tls: true
+  reality-opts:
+    public-key: 3wFF83gtIA0sXj-6GGCAa--oQbSr0MVUj0FBc-0QmiE
+    short-id: e572b6579ea525d4
+  servername: 71b840t.de7.h1clayd.click
+  client-fingerprint: chrome
+- name: 🇩🇪 德国 (Germany) 16 - xiaohe
   server: 46.62.152.237
   port: 8009
   udp: true
@@ -211,7 +156,7 @@ proxies:
   servername: hy.cksurge.ir
   skip-cert-verify: false
   client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 23 - xiaohe
+- name: 🇩🇪 德国 (Germany) 17 - xiaohe
   server: 82.39.171.12
   port: 443
   udp: true
@@ -224,20 +169,7 @@ proxies:
     short-id: c39cc7310a
   servername: yahoo.com
   client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 24 - xiaohe
-  server: 89.167.2.185
-  port: 993
-  udp: true
-  type: vless
-  uuid: 17ead557-8407-42ae-b9a1-f11a869f99c6
-  tls: true
-  servername: ifi1.modemjibi.com
-  skip-cert-verify: false
-  client-fingerprint: chrome
-  network: ws
-  ws-opts:
-    path: /
-- name: 🇩🇪 德国 (Germany) 25 - xiaohe
+- name: 🇩🇪 德国 (Germany) 18 - xiaohe
   server: hw7.jirjirakirani.com
   port: 993
   udp: true
@@ -252,33 +184,33 @@ proxies:
     path: /
     headers:
       Host: hw7.jirjirakirani.com.
-- name: 🇩🇪 德国 (Germany) 26 - xiaohe
-  server: 195.206.235.202
-  port: 443
+- name: 🇩🇪 德国 (Germany) 19 - xiaohe
+  server: 81.94.148.181
+  port: 5443
   udp: true
   type: vless
-  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
+  uuid: f2c9ded5-bbca-42e7-97dd-815390436b20
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: MzgB17ZFbKqs8pbC3EscTzHid_ENc-k_Cp6nXl-2knw
-    short-id: 6976d670818644cc
-  servername: 4935e4t.de25.h1clayd.click
-  client-fingerprint: chrome
-- name: 🇩🇪 德国 (Germany) 27 - xiaohe
-  server: 5.129.253.99
-  port: 443
+    public-key: OXnap6Ok4kqzOoha_F0Ok1apsiDqtIPTNiOgcmgEJHs
+    short-id: 9d38f712c433fcfb
+  servername: media.worldpres.xyz
+  client-fingerprint: qq
+- name: 🇩🇪 德国 (Germany) 20 - xiaohe
+  server: 89.167.2.185
+  port: 993
   udp: true
   type: vless
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+  uuid: 17ead557-8407-42ae-b9a1-f11a869f99c6
   tls: true
-  servername: marigold.gerqix.online
+  servername: ifi1.modemjibi.com.
   skip-cert-verify: false
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: glush.de5.v1
-- name: 🇩🇪 德国 (Germany) 28 - xiaohe
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /
+- name: 🇩🇪 德国 (Germany) 21 - xiaohe
   server: brookhaven.moltex.click
   port: 443
   udp: true
@@ -291,21 +223,105 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: glush.wifi.v1
-- name: 🇩🇪 德国 (Germany) 29 - xiaohe
-  server: sandstone.gerqix.online
+- name: 🇩🇪 德国 (Germany) 22 - xiaohe
+  server: 81.94.148.242
+  port: 5443
+  udp: true
+  type: vless
+  uuid: f2c9ded5-bbca-42e7-97dd-815390436b20
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: OXnap6Ok4kqzOoha_F0Ok1apsiDqtIPTNiOgcmgEJHs
+    short-id: 9d38f712c433fcfb
+  servername: media.worldpres.xyz
+  client-fingerprint: qq
+- name: 🇩🇪 德国 (Germany) 23 - xiaohe
+  server: 78.159.245.192
+  port: 5443
+  udp: true
+  type: vless
+  uuid: f2c9ded5-bbca-42e7-97dd-815390436b20
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: OXnap6Ok4kqzOoha_F0Ok1apsiDqtIPTNiOgcmgEJHs
+    short-id: 9d38f712c433fcfb
+  servername: news.worldpres.xyz
+  client-fingerprint: qq
+- name: 🇩🇪 德国 (Germany) 24 - xiaohe
+  server: 5.129.253.99
   port: 443
   udp: true
   type: vless
   uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
   tls: true
-  servername: sandstone.gerqix.online
+  servername: marigold.gerqix.online
   skip-cert-verify: false
   client-fingerprint: firefox
   network: grpc
   grpc-opts:
-    grpc-service-name: glush.de6.v1
-- name: 🇩🇪 德国 (Germany) 30 - xiaohe
-  server: 104.17.70.206
+    grpc-service-name: glush.de5.v1
+- name: 🇩🇪 德国 (Germany) 25 - xiaohe
+  server: harbor.gerqix.online
+  port: 443
+  udp: true
+  type: vless
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+  tls: true
+  servername: moorhen.gerqix.online
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /api/de1/stream
+    headers:
+      Host: harbor.gerqix.online
+- name: 🇩🇪 德国 (Germany) 26 - xiaohe
+  server: 81.200.158.26
+  port: 443
+  udp: true
+  type: vless
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+  tls: true
+  servername: bookcloth.merlano.monster
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /api/de2/stream
+    headers:
+      Host: foliose.merlano.monster
+- name: 🇩🇪 德国 (Germany) 27 - xiaohe
+  server: mintleaf.moltex.click
+  port: 443
+  udp: true
+  type: vless
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+  tls: true
+  servername: mintleaf.moltex.click
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  network: ws
+  ws-opts:
+    path: /api/de4/stream
+    headers:
+      Host: mintleaf.moltex.click
+- name: 🇩🇪 德国 (Germany) 28 - xiaohe
+  server: 81.94.148.6
+  port: 5443
+  udp: true
+  type: vless
+  uuid: f2c9ded5-bbca-42e7-97dd-815390436b20
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: OXnap6Ok4kqzOoha_F0Ok1apsiDqtIPTNiOgcmgEJHs
+    short-id: 9d38f712c433fcfb
+  servername: media.worldpres.xyz
+  client-fingerprint: qq
+- name: 🇩🇪 德国 (Germany) 29 - xiaohe
+  server: 104.27.97.42
   port: 8443
   udp: true
   type: vless
@@ -319,34 +335,33 @@ proxies:
     path: /
     headers:
       Host: free.sahanwickramasinghe.com
+- name: 🇩🇪 德国 (Germany) 30 - xiaohe
+  server: 178.162.254.38
+  port: 8388
+  udp: true
+  type: ss
+  cipher: aes-256-gcm
+  password: itzvpn@321
 - name: 🇩🇪 德国 (Germany) 31 - xiaohe
-  server: 72.56.238.135
-  port: 443
+  server: 57.129.113.16
+  port: 8388
   udp: true
-  type: vless
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
-  tls: true
-  servername: mintleaf.moltex.click
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /api/de4/stream
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: NcAXc0UZI6yQJE1p8QmOv8
 - name: 🇩🇪 德国 (Germany) 32 - xiaohe
-  server: 72.56.1.44
+  server: 195.206.235.202
   port: 443
   udp: true
   type: vless
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
+  flow: xtls-rprx-vision
   tls: true
-  servername: larchbank.elvano.website
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  network: ws
-  ws-opts:
-    path: /api/de2/stream
-    headers:
-      Host: woodgrain.filnex.baby
+  reality-opts:
+    public-key: MzgB17ZFbKqs8pbC3EscTzHid_ENc-k_Cp6nXl-2knw
+    short-id: 6976d670818644cc
+  servername: 4935e4t.de25.h1clayd.click
+  client-fingerprint: chrome
 - name: 🇩🇪 德国 (Germany) 33 - xiaohe
   server: 45.129.242.56
   port: 443
@@ -361,17 +376,17 @@ proxies:
   servername: www.cloudflare.com
   client-fingerprint: chrome
 - name: 🇩🇪 德国 (Germany) 34 - xiaohe
-  server: leviko-de5717.shopingggg.ir
+  server: 177.3.221.248
   port: 443
   udp: true
   type: vless
-  uuid: a346c521-7a7f-452b-9356-a4893feb5982
+  uuid: 1d1eda2e-0bd7-4478-877b-1c5425c6c4dd
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: FWitre1jinQR7qz5HQ0q2Q4Gg9xA9B0SyizCziN7Ch0
-    short-id: 457fab2ac885dbe0
-  servername: ee1-r.bankai.party
+    public-key: yr_opKG6DGTppNDXkk-DhGSYJZXbb9o-caexk2FZO38
+    short-id: 8f3c6e2a1b5d4f09
+  servername: tradingview.com
   client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
