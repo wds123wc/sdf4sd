@@ -4,32 +4,32 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇭🇺 匈牙利 (Hungary) 01 - xiaohe
-  server: 172.67.131.125
-  port: 2083
+- name: 🇹🇭 泰国 (Thailand) 01 (家宽) - xiaohe
+  server: 188.114.97.1
+  port: 443
   udp: true
   type: vless
-  uuid: f418674e-f518-4318-8ff9-e10000000046
+  uuid: 7f3a9c21-4b8e-4d01-a502-1a2b3c4d0311
   tls: true
-  servername: smart-edge-424.arti98399-1905.workers.dev
+  servername: orc.a56.me
   skip-cert-verify: false
   client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /sync
+    path: /cdnws
     headers:
-      Host: smart-edge-424.arti98399-1905.workers.dev
+      Host: orc.a56.me
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇭🇺 匈牙利 (Hungary) 01 - xiaohe
+  - 🇹🇭 泰国 (Thailand) 01 (家宽) - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇭🇺 匈牙利 (Hungary) 01 - xiaohe
+  - 🇹🇭 泰国 (Thailand) 01 (家宽) - xiaohe
 rules:
 - MATCH,PROXIES
