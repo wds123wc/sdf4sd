@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇱🇰 斯里兰卡 (Sri Lanka) 01 - xiaohe
-  server: 8.6.112.86
+  server: 104.18.21.69
   port: 8080
   udp: true
   type: vless
