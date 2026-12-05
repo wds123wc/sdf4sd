@@ -10,17 +10,32 @@ proxies:
   udp: true
   type: vless
   uuid: b83faafc-cbb7-4655-99d4-2c4c39a49d1b
+- name: 🇻🇳 越南 (Vietnam) 02 - xiaohe
+  server: chongshifei.cpminig.com
+  port: 443
+  udp: true
+  type: vless
+  uuid: 725704a8-9fac-4151-9457-54aa81791643
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: RiEfCp2R7ONmTBra-OV5ipNWvMxR6xsU2ajn1iwwMA0
+    short-id: 7076ab5bed
+  servername: www.viettel.com.vn
+  client-fingerprint: ios
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
   - 🇻🇳 越南 (Vietnam) 01 - xiaohe
+  - 🇻🇳 越南 (Vietnam) 02 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
   - 🇻🇳 越南 (Vietnam) 01 - xiaohe
+  - 🇻🇳 越南 (Vietnam) 02 - xiaohe
 rules:
 - MATCH,PROXIES
