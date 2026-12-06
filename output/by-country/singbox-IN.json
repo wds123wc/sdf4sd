@@ -14,7 +14,7 @@
         "server_name": "www.apple.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
@@ -51,33 +51,23 @@
       "uuid": "68512eac-cd53-4de3-8d1e-08f6e04af1a9",
       "transport": {
         "type": "ws",
-        "path": "/vless",
-        "headers": {
-          "Host": "13.140.56.100"
-        }
+        "path": "/vless"
       }
     },
     {
       "type": "vless",
       "tag": "🇮🇳 印度 (India) 04 - xiaohe",
-      "server": "cdn2.plumstatic.com",
+      "server": "img2.plumstatic.com",
       "server_port": 443,
-      "uuid": "c9c0a897-3a9a-461d-9185-50654ed88180",
+      "uuid": "eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf",
       "tls": {
         "enabled": true,
-        "server_name": "cdn2.plumstatic.com",
-        "insecure": false,
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
+        "server_name": "img2.plumstatic.com",
+        "insecure": false
       },
       "transport": {
         "type": "ws",
-        "path": "/ws",
-        "headers": {
-          "Host": "cdn2.plumstatic.com"
-        }
+        "path": "/ws"
       }
     },
     {

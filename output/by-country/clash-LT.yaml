@@ -16,7 +16,7 @@ proxies:
     public-key: QPj-ZKNv0duWyAyI8vbBedzxtoansEwxi9SF4XEJWjQ
     short-id: a1ab5a56bcca15
   servername: lt.glassgrove.cloud
-  client-fingerprint: ''
+  client-fingerprint: random
 proxy-groups:
 - name: PROXIES
   type: select
