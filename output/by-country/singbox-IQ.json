@@ -5,24 +5,22 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇨🇿 捷克 (Czech) 01 - xiaohe",
-      "server": "95.182.90.125",
+      "tag": "🇮🇶 IQ 01 - xiaohe",
+      "server": "81.90.25.216",
       "server_port": 443,
-      "uuid": "dcf8afe4-f082-43cd-9c7e-efabc25fa905",
+      "uuid": "cf4bb54a-7b88-4edf-962b-8068c7ecfffa",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "aiyawoqushangtoule.dpdns.org",
-        "insecure": false,
+        "server_name": "gm2.cdnbeelinebp.space",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/pyip=ProxyIP.LV.CMLiussss.net",
-        "headers": {
-          "Host": "aiyawoqushangtoule.dpdns.org"
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "Zt0h6JXTBSsDwgl1duhGNc3q6tpE1IVYbJcThjTN9gY",
+          "short_id": "072e288e84e5dd58"
         }
       }
     },
@@ -31,14 +29,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇨🇿 捷克 (Czech) 01 - xiaohe"
+        "🇮🇶 IQ 01 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇨🇿 捷克 (Czech) 01 - xiaohe"
+        "🇮🇶 IQ 01 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
