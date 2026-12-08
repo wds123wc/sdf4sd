@@ -12,19 +12,6 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇸🇪 瑞典 (Sweden) 02 - xiaohe
-  server: 94.185.83.38
-  port: 443
-  udp: true
-  type: vless
-  uuid: c1e03378-a52a-0002-898a-1edd57c26ed5
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
-    short-id: 1c3e8241a8743df9
-  servername: brointelengence.com
-  client-fingerprint: chrome
-- name: 🇸🇪 瑞典 (Sweden) 03 - xiaohe
   server: 138.124.86.230
   port: 48115
   udp: true
@@ -33,10 +20,11 @@ proxies:
   tls: true
   servername: 138-124-86-230.sslip.io
   skip-cert-verify: false
+  client-fingerprint: edge
   network: grpc
   grpc-opts:
     grpc-service-name: 138-124-86-230-sslip-io
-- name: 🇸🇪 瑞典 (Sweden) 04 - xiaohe
+- name: 🇸🇪 瑞典 (Sweden) 03 - xiaohe
   server: 138.199.55.246
   port: 52014
   udp: true
@@ -49,7 +37,7 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: chrome
-- name: 🇸🇪 瑞典 (Sweden) 05 - xiaohe
+- name: 🇸🇪 瑞典 (Sweden) 04 - xiaohe
   server: 62.93.166.184
   port: 1270
   udp: true
@@ -60,30 +48,358 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇸🇪 瑞典 (Sweden) 06 - xiaohe
-  server: 45.86.158.103
-  port: 443
+- name: 🇸🇪 瑞典 (Sweden) 05 - xiaohe
+  server: 62.93.166.155
+  port: 52014
   udp: true
   type: vless
-  uuid: 400a220c-4092-4a6c-96e5-55d63d88eb67
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: bCmM5vFTSM0HqujNeaoxOqOJu3taLdV3pQ94evfSYGU
-    short-id: 227f99523234d6c5
-  servername: aa4de5t.se-p1.hopnode.icu
-  client-fingerprint: ''
-- name: 🇸🇪 瑞典 (Sweden) 07 - xiaohe
-  server: 5.178.109.174
-  port: 14430
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: safari
+- name: 🇸🇪 瑞典 (Sweden) 06 - xiaohe
+  server: 62.93.166.168
+  port: 52014
   udp: true
   type: vless
-  uuid: 80de563a-cac8-40ea-8cb0-4cb082dd92f9
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: firefox
+- name: 🇸🇪 瑞典 (Sweden) 07 - xiaohe
+  server: 138.199.55.230
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇸🇪 瑞典 (Sweden) 08 - xiaohe
+  server: 196.196.5.28
+  port: 443
+  udp: true
+  type: vless
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  tls: true
+  servername: aiyawoqushangtoule.dpdns.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /vless
+    path: /pyip=ProxyIP.SE.CMLiussss.net
     headers:
-      Host: 5.178.109.174
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇸🇪 瑞典 (Sweden) 09 - xiaohe
+  server: 37.203.209.26
+  port: 443
+  udp: true
+  type: vless
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  tls: true
+  servername: aiyawoqushangtoule.dpdns.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.SE.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇸🇪 瑞典 (Sweden) 10 - xiaohe
+  server: 16.170.253.163
+  port: 443
+  udp: true
+  type: vless
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  tls: true
+  servername: aiyawoqushangtoule.dpdns.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.SE.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇸🇪 瑞典 (Sweden) 11 - xiaohe
+  server: 37.203.209.42
+  port: 443
+  udp: true
+  type: vless
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  tls: true
+  servername: aiyawoqushangtoule.dpdns.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.SE.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇸🇪 瑞典 (Sweden) 12 - xiaohe
+  server: 193.168.197.68
+  port: 443
+  udp: true
+  type: vless
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  tls: true
+  servername: aiyawoqushangtoule.dpdns.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.SE.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇸🇪 瑞典 (Sweden) 13 - xiaohe
+  server: 5.175.236.54
+  port: 443
+  udp: true
+  type: vless
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  tls: true
+  servername: aiyawoqushangtoule.dpdns.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.SE.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇸🇪 瑞典 (Sweden) 14 - xiaohe
+  server: 5.175.236.53
+  port: 443
+  udp: true
+  type: vless
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  tls: true
+  servername: aiyawoqushangtoule.dpdns.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.SE.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇸🇪 瑞典 (Sweden) 15 - xiaohe
+  server: 158.179.206.143
+  port: 443
+  udp: true
+  type: vless
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  tls: true
+  servername: aiyawoqushangtoule.dpdns.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.SE.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇸🇪 瑞典 (Sweden) 16 - xiaohe
+  server: 41.216.182.98
+  port: 443
+  udp: true
+  type: vless
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  tls: true
+  servername: aiyawoqushangtoule.dpdns.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.SE.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇸🇪 瑞典 (Sweden) 17 - xiaohe
+  server: 206.168.215.172
+  port: 443
+  udp: true
+  type: vless
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  tls: true
+  servername: aiyawoqushangtoule.dpdns.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.SE.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇸🇪 瑞典 (Sweden) 18 - xiaohe
+  server: 46.8.236.208
+  port: 443
+  udp: true
+  type: vless
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  tls: true
+  servername: aiyawoqushangtoule.dpdns.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.LV.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇸🇪 瑞典 (Sweden) 19 - xiaohe
+  server: 46.8.237.3
+  port: 443
+  udp: true
+  type: vless
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  tls: true
+  servername: aiyawoqushangtoule.dpdns.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.LV.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇸🇪 瑞典 (Sweden) 20 - xiaohe
+  server: 185.9.26.11
+  port: 443
+  udp: true
+  type: vless
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  tls: true
+  servername: aiyawoqushangtoule.dpdns.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.FI.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇸🇪 瑞典 (Sweden) 21 - xiaohe
+  server: 138.124.80.13
+  port: 443
+  udp: true
+  type: vless
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  tls: true
+  servername: aiyawoqushangtoule.dpdns.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.FI.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇸🇪 瑞典 (Sweden) 22 - xiaohe
+  server: 84.32.154.0
+  port: 443
+  udp: true
+  type: vless
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  tls: true
+  servername: aiyawoqushangtoule.dpdns.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.SE.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇸🇪 瑞典 (Sweden) 23 - xiaohe
+  server: 89.125.92.172
+  port: 443
+  udp: true
+  type: vless
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  tls: true
+  servername: aiyawoqushangtoule.dpdns.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.FI.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇸🇪 瑞典 (Sweden) 24 - xiaohe
+  server: 91.204.75.253
+  port: 443
+  udp: true
+  type: vless
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  tls: true
+  servername: aiyawoqushangtoule.dpdns.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.LV.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇸🇪 瑞典 (Sweden) 25 - xiaohe
+  server: 91.211.114.208
+  port: 443
+  udp: true
+  type: vless
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  tls: true
+  servername: aiyawoqushangtoule.dpdns.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.FI.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇸🇪 瑞典 (Sweden) 26 - xiaohe
+  server: 2.26.101.36
+  port: 443
+  udp: true
+  type: vless
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  tls: true
+  servername: aiyawoqushangtoule.dpdns.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.FI.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
+- name: 🇸🇪 瑞典 (Sweden) 27 - xiaohe
+  server: 177.3.209.36
+  port: 443
+  udp: true
+  type: vless
+  uuid: 31bb50c4-06cf-43f0-a599-71cc3e76dc10
+  tls: true
+  servername: se3.mmgse.dynv6.net
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /ws-direct-se3
+    headers:
+      Host: se3.mmgse.dynv6.net
+- name: 🇸🇪 瑞典 (Sweden) 28 - xiaohe
+  server: 85.192.31.96
+  port: 443
+  udp: true
+  type: vless
+  uuid: dcf8afe4-f082-43cd-9c7e-efabc25fa905
+  tls: true
+  servername: aiyawoqushangtoule.dpdns.org
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /pyip=ProxyIP.FI.CMLiussss.net
+    headers:
+      Host: aiyawoqushangtoule.dpdns.org
 proxy-groups:
 - name: PROXIES
   type: select
@@ -96,6 +412,27 @@ proxy-groups:
   - 🇸🇪 瑞典 (Sweden) 05 - xiaohe
   - 🇸🇪 瑞典 (Sweden) 06 - xiaohe
   - 🇸🇪 瑞典 (Sweden) 07 - xiaohe
+  - 🇸🇪 瑞典 (Sweden) 08 - xiaohe
+  - 🇸🇪 瑞典 (Sweden) 09 - xiaohe
+  - 🇸🇪 瑞典 (Sweden) 10 - xiaohe
+  - 🇸🇪 瑞典 (Sweden) 11 - xiaohe
+  - 🇸🇪 瑞典 (Sweden) 12 - xiaohe
+  - 🇸🇪 瑞典 (Sweden) 13 - xiaohe
+  - 🇸🇪 瑞典 (Sweden) 14 - xiaohe
+  - 🇸🇪 瑞典 (Sweden) 15 - xiaohe
+  - 🇸🇪 瑞典 (Sweden) 16 - xiaohe
+  - 🇸🇪 瑞典 (Sweden) 17 - xiaohe
+  - 🇸🇪 瑞典 (Sweden) 18 - xiaohe
+  - 🇸🇪 瑞典 (Sweden) 19 - xiaohe
+  - 🇸🇪 瑞典 (Sweden) 20 - xiaohe
+  - 🇸🇪 瑞典 (Sweden) 21 - xiaohe
+  - 🇸🇪 瑞典 (Sweden) 22 - xiaohe
+  - 🇸🇪 瑞典 (Sweden) 23 - xiaohe
+  - 🇸🇪 瑞典 (Sweden) 24 - xiaohe
+  - 🇸🇪 瑞典 (Sweden) 25 - xiaohe
+  - 🇸🇪 瑞典 (Sweden) 26 - xiaohe
+  - 🇸🇪 瑞典 (Sweden) 27 - xiaohe
+  - 🇸🇪 瑞典 (Sweden) 28 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -108,5 +445,26 @@ proxy-groups:
   - 🇸🇪 瑞典 (Sweden) 05 - xiaohe
   - 🇸🇪 瑞典 (Sweden) 06 - xiaohe
   - 🇸🇪 瑞典 (Sweden) 07 - xiaohe
+  - 🇸🇪 瑞典 (Sweden) 08 - xiaohe
+  - 🇸🇪 瑞典 (Sweden) 09 - xiaohe
+  - 🇸🇪 瑞典 (Sweden) 10 - xiaohe
+  - 🇸🇪 瑞典 (Sweden) 11 - xiaohe
+  - 🇸🇪 瑞典 (Sweden) 12 - xiaohe
+  - 🇸🇪 瑞典 (Sweden) 13 - xiaohe
+  - 🇸🇪 瑞典 (Sweden) 14 - xiaohe
+  - 🇸🇪 瑞典 (Sweden) 15 - xiaohe
+  - 🇸🇪 瑞典 (Sweden) 16 - xiaohe
+  - 🇸🇪 瑞典 (Sweden) 17 - xiaohe
+  - 🇸🇪 瑞典 (Sweden) 18 - xiaohe
+  - 🇸🇪 瑞典 (Sweden) 19 - xiaohe
+  - 🇸🇪 瑞典 (Sweden) 20 - xiaohe
+  - 🇸🇪 瑞典 (Sweden) 21 - xiaohe
+  - 🇸🇪 瑞典 (Sweden) 22 - xiaohe
+  - 🇸🇪 瑞典 (Sweden) 23 - xiaohe
+  - 🇸🇪 瑞典 (Sweden) 24 - xiaohe
+  - 🇸🇪 瑞典 (Sweden) 25 - xiaohe
+  - 🇸🇪 瑞典 (Sweden) 26 - xiaohe
+  - 🇸🇪 瑞典 (Sweden) 27 - xiaohe
+  - 🇸🇪 瑞典 (Sweden) 28 - xiaohe
 rules:
 - MATCH,PROXIES

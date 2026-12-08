@@ -6,7 +6,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇮🇹 意大利 (Italy) 01 - xiaohe",
-      "server": "202.50.253.27",
+      "server": "185.164.175.81",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -14,22 +14,6 @@
     {
       "type": "shadowsocks",
       "tag": "🇮🇹 意大利 (Italy) 02 - xiaohe",
-      "server": "202.50.253.54",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇮🇹 意大利 (Italy) 03 - xiaohe",
-      "server": "202.50.253.45",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇮🇹 意大利 (Italy) 04 - xiaohe",
       "server": "202.50.253.18",
       "server_port": 19999,
       "method": "aes-256-gcm",
@@ -37,15 +21,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇮🇹 意大利 (Italy) 05 - xiaohe",
-      "server": "202.50.253.72",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇮🇹 意大利 (Italy) 06 - xiaohe",
+      "tag": "🇮🇹 意大利 (Italy) 03 - xiaohe",
       "server": "202.50.253.63",
       "server_port": 19999,
       "method": "aes-256-gcm",
@@ -53,8 +29,32 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇮🇹 意大利 (Italy) 07 - xiaohe",
+      "tag": "🇮🇹 意大利 (Italy) 04 - xiaohe",
+      "server": "202.50.253.54",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇮🇹 意大利 (Italy) 05 - xiaohe",
+      "server": "202.50.253.90",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇮🇹 意大利 (Italy) 06 - xiaohe",
       "server": "202.50.253.99",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇮🇹 意大利 (Italy) 07 - xiaohe",
+      "server": "202.50.253.45",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -70,7 +70,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇮🇹 意大利 (Italy) 09 - xiaohe",
-      "server": "185.164.175.81",
+      "server": "202.50.253.27",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -78,7 +78,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇮🇹 意大利 (Italy) 10 - xiaohe",
-      "server": "202.50.253.90",
+      "server": "202.50.253.72",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -94,10 +94,9 @@
     {
       "type": "vless",
       "tag": "🇮🇹 意大利 (Italy) 12 - xiaohe",
-      "server": "82.118.16.187",
-      "server_port": 443,
-      "uuid": "dc2259c4-388e-4285-ba18-df619b6672b6",
-      "flow": "xtls-rprx-vision",
+      "server": "57.131.38.163",
+      "server_port": 2053,
+      "uuid": "06184d34-c8c0-403b-9df7-f5cbd865650f",
       "tls": {
         "enabled": true,
         "server_name": "www.cloudflare.com",
@@ -107,8 +106,55 @@
         },
         "reality": {
           "enabled": true,
-          "public_key": "R5ycsjJ-v024902dMSqTsSdqxUwCFEXMebdBEWFt9VU",
-          "short_id": "cd6065902eea7a02"
+          "public_key": "r0dikfj3S7_pyyxCvciNVDIlCHhM3JUgWbqCOOeAIVI",
+          "short_id": "26add55edd7d1e11"
+        }
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇮🇹 意大利 (Italy) 13 - xiaohe",
+      "server": "91.201.65.122",
+      "server_port": 9050,
+      "method": "aes-256-cfb",
+      "password": "FG5ddLsMPbV5CutE"
+    },
+    {
+      "type": "vless",
+      "tag": "🇮🇹 意大利 (Italy) 14 - xiaohe",
+      "server": "audio.plumstatic.com",
+      "server_port": 443,
+      "uuid": "eae7dbe5-2ccf-46e1-88fd-dc6106c26ecf",
+      "tls": {
+        "enabled": true,
+        "server_name": "audio.plumstatic.com",
+        "insecure": false
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/ws"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇮🇹 意大利 (Italy) 15 - xiaohe",
+      "server": "83.219.97.75",
+      "server_port": 443,
+      "uuid": "dcf8afe4-f082-43cd-9c7e-efabc25fa905",
+      "tls": {
+        "enabled": true,
+        "server_name": "aiyawoqushangtoule.dpdns.org",
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/pyip=ProxyIP.FI.CMLiussss.net",
+        "headers": {
+          "Host": "aiyawoqushangtoule.dpdns.org"
         }
       }
     },
@@ -128,7 +174,10 @@
         "🇮🇹 意大利 (Italy) 09 - xiaohe",
         "🇮🇹 意大利 (Italy) 10 - xiaohe",
         "🇮🇹 意大利 (Italy) 11 - xiaohe",
-        "🇮🇹 意大利 (Italy) 12 - xiaohe"
+        "🇮🇹 意大利 (Italy) 12 - xiaohe",
+        "🇮🇹 意大利 (Italy) 13 - xiaohe",
+        "🇮🇹 意大利 (Italy) 14 - xiaohe",
+        "🇮🇹 意大利 (Italy) 15 - xiaohe"
       ]
     },
     {
@@ -146,7 +195,10 @@
         "🇮🇹 意大利 (Italy) 09 - xiaohe",
         "🇮🇹 意大利 (Italy) 10 - xiaohe",
         "🇮🇹 意大利 (Italy) 11 - xiaohe",
-        "🇮🇹 意大利 (Italy) 12 - xiaohe"
+        "🇮🇹 意大利 (Italy) 12 - xiaohe",
+        "🇮🇹 意大利 (Italy) 13 - xiaohe",
+        "🇮🇹 意大利 (Italy) 14 - xiaohe",
+        "🇮🇹 意大利 (Italy) 15 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
