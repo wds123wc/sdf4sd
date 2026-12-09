@@ -5,19 +5,6 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇭🇷 克罗地亚 (Croatia) 01 - xiaohe
-  server: 45.95.169.35
-  port: 443
-  udp: true
-  type: vless
-  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
-  tls: true
-  servername: pages-q2dd.sagereef.org
-  skip-cert-verify: false
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: mobile.api.Event
-- name: 🇭🇷 克罗地亚 (Croatia) 02 - xiaohe
   server: 45.95.169.44
   port: 443
   udp: true
@@ -30,6 +17,31 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: mobile.api.Event
+- name: 🇭🇷 克罗地亚 (Croatia) 02 - xiaohe
+  server: 45.95.169.35
+  port: 443
+  udp: true
+  type: vless
+  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
+  tls: true
+  servername: pages-q2dd.sagereef.org
+  skip-cert-verify: false
+  network: grpc
+  grpc-opts:
+    grpc-service-name: mobile.api.Event
+- name: 🇭🇷 克罗地亚 (Croatia) 03 - xiaohe
+  server: 45.95.169.31
+  port: 443
+  udp: true
+  type: vless
+  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
+  tls: true
+  servername: cloud-3ijg.sagereef.org
+  skip-cert-verify: false
+  client-fingerprint: firefox
+  network: grpc
+  grpc-opts:
+    grpc-service-name: mobile.api.Event
 proxy-groups:
 - name: PROXIES
   type: select
@@ -37,6 +49,7 @@ proxy-groups:
   - AUTO
   - 🇭🇷 克罗地亚 (Croatia) 01 - xiaohe
   - 🇭🇷 克罗地亚 (Croatia) 02 - xiaohe
+  - 🇭🇷 克罗地亚 (Croatia) 03 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -44,5 +57,6 @@ proxy-groups:
   proxies:
   - 🇭🇷 克罗地亚 (Croatia) 01 - xiaohe
   - 🇭🇷 克罗地亚 (Croatia) 02 - xiaohe
+  - 🇭🇷 克罗地亚 (Croatia) 03 - xiaohe
 rules:
 - MATCH,PROXIES
