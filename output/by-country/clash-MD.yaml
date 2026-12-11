@@ -13,7 +13,7 @@ proxies:
   tls: true
   servername: feeds-k8uw.sagereef.org
   skip-cert-verify: false
-  client-fingerprint: firefox
+  client-fingerprint: chrome
   network: grpc
   grpc-opts:
     grpc-service-name: mobile.api.Event
