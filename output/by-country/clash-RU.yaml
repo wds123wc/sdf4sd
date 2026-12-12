@@ -5,54 +5,51 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇷🇺 俄罗斯 (Russia) 01 - xiaohe
-  server: 222.167.237.236
+  server: 222.167.237.177
   port: 443
   udp: true
   type: vless
-  uuid: 6a5c4777-1341-47ac-acc2-edd4473df18d
+  uuid: f4a16e97-d212-4693-aca6-156e7ae21d28
   tls: true
-  servername: tansy-crest.cdn.cachefleet.com
+  servername: myrtle-sound.cdn.cachefleet.com
   skip-cert-verify: false
+  client-fingerprint: qq
+  network: grpc
+  grpc-opts:
+    grpc-service-name: 86851c9f1da3ba07
+- name: 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
+  server: 130.49.189.27
+  port: 443
+  udp: true
+  type: vless
+  uuid: c45deb3c-18a7-4fbd-849c-525503c0e2a0
+  tls: true
+  reality-opts:
+    public-key: Wg8Ur2Q8sjjosmEtEMCU1ZActDRqmFn9VBz15uSoNz0
+    short-id: 09487e55
+  servername: dji.com
   client-fingerprint: firefox
   network: grpc
   grpc-opts:
-    grpc-service-name: 3fa1cdac1830d911
-- name: 🇷🇺 俄罗斯 (Russia) 02 - xiaohe
-  server: 103.88.243.142
-  port: 11592
-  udp: true
-  type: hysteria2
-  password: 41edb44c8e
-  sni: 103.88.243.142
-  skip-cert-verify: true
+    grpc-service-name: grpc
 - name: 🇷🇺 俄罗斯 (Russia) 03 - xiaohe
-  server: 78.159.240.11
-  port: 445
+  server: 185.230.53.103
+  port: 443
   udp: true
   type: vless
-  uuid: 37af0181-5598-4aad-a040-d926bcb65757
+  uuid: 837ed6e3-e711-0003-b141-26d629470ead
+  flow: xtls-rprx-vision
   tls: true
-  reality-opts:
-    public-key: VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA
-  servername: passport.yandex.ru
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc
+  servername: ru1.venturavpn.club
+  skip-cert-verify: false
+  client-fingerprint: firefox
 - name: 🇷🇺 俄罗斯 (Russia) 04 - xiaohe
-  server: 78.159.246.83
-  port: 445
+  server: 130.49.189.158
+  port: 43558
   udp: true
-  type: vless
-  uuid: 37af0181-5598-4aad-a040-d926bcb65757
-  tls: true
-  reality-opts:
-    public-key: VHWmCkZwC5XE-ctv0p8BinjoIx4SWgJUIsZPrhNf6TA
-  servername: passport.yandex.ru
-  client-fingerprint: chrome
-  network: grpc
-  grpc-opts:
-    grpc-service-name: grpc
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: 0SxLXFtomY9ypO4o8rrNWEpNSZEFzsMnfhBETUd3oOw=
 proxy-groups:
 - name: PROXIES
   type: select
