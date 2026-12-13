@@ -16,7 +16,7 @@ proxies:
     headers:
       Host: d3ovxdam53bl8f.cloudfront.net
 - name: 🇹🇭 泰国 (Thailand) 02 - xiaohe
-  server: 13.227.65.121
+  server: aisplay.ais.co.th
   port: 80
   udp: true
   type: vless

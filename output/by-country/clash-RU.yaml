@@ -10,7 +10,7 @@ proxies:
   udp: true
   type: hysteria2
   password: 41edb44c8e
-  sni: 103.88.243.142
+  sni: srv-17e124.21freedom.net
   skip-cert-verify: true
 proxy-groups:
 - name: PROXIES
