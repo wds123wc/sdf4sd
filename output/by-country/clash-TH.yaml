@@ -9,14 +9,14 @@ proxies:
   port: 80
   udp: true
   type: vless
-  uuid: 75af387f-99c5-47a8-9f1b-1eb9703a5707
+  uuid: 12a4595e-70f1-4bbe-8ae8-eae3363c4891
   network: ws
   ws-opts:
-    path: /pro
+    path: /ggf
     headers:
-      Host: d3ovxdam53bl8f.cloudfront.net
+      Host: dz1wsoabehhmc.cloudfront.net
 - name: 🇹🇭 泰国 (Thailand) 02 - xiaohe
-  server: aisplay.ais.co.th
+  server: 13.227.65.121
   port: 80
   udp: true
   type: vless

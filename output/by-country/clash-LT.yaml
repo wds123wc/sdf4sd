@@ -5,6 +5,17 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇱🇹 立陶宛 (Lithuania) 01 - xiaohe
+  server: 88.216.127.89
+  port: 443
+  udp: true
+  type: vless
+  uuid: 72bbc413-5e5a-4ccc-900e-6be220b0de03
+  flow: xtls-rprx-vision
+  tls: true
+  servername: app.streamru19.net
+  skip-cert-verify: false
+  client-fingerprint: firefox
+- name: 🇱🇹 立陶宛 (Lithuania) 02 - xiaohe
   server: 45.15.179.54
   port: 443
   udp: true
@@ -15,19 +26,6 @@ proxies:
     public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
     short-id: 0b7a02ad3ef5b4e3
   servername: bdc5a0t.lt4.h1clayd.click
-  client-fingerprint: firefox
-- name: 🇱🇹 立陶宛 (Lithuania) 02 - xiaohe
-  server: 78.159.246.34
-  port: 443
-  udp: true
-  type: vless
-  uuid: 0b110f66-791c-4cf3-8c7b-a47bec212848
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: dEFU_6GUGwQ-w0iPTjLx09-h_9iV2YXEL5KZb7RSYxs
-    short-id: d9128e746fe61e20
-  servername: lts.xanka.best
   client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
