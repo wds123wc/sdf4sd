@@ -18,30 +18,33 @@ proxies:
   type: vless
   uuid: c57dfe75-f85d-45db-a59a-56ec1563ea84
 - name: 🇫🇮 芬兰 (Finland) 03 - xiaohe
-  server: 178.17.53.51
-  port: 8443
-  udp: true
-  type: vless
-  uuid: e433db5f-8e1f-4dcd-b2a1-9d81997de5ee
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: f25sygANXTpzdc9YPCwkggwSmm3piA3BluSeHdfG-hg
-  servername: www.nokia.com
-  client-fingerprint: chrome
-- name: 🇫🇮 芬兰 (Finland) 04 - xiaohe
-  server: 77.83.247.149
+  server: 196.196.204.171
   port: 443
   udp: true
   type: vless
-  uuid: 22ddd10f-c3c9-5f31-a315-1b8928b4a38c
+  uuid: 804a5943-d73a-4961-aebc-aa73c8d6515c
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: RBmcBDC4gj5zS6ow-9FruHxjNWY1oGDymnROUusT_AA
-    short-id: 1b430b2d
-  servername: www.cloudflare.com
+    public-key: pRGxN6c1wER3m2BhOVxEO0JCJSOcXzJra5M4JUq2Vgs
+    short-id: e4df9a46ae4246b7
+  servername: f0d6a8t.fi11.hopnode.icu
   client-fingerprint: firefox
+- name: 🇫🇮 芬兰 (Finland) 04 - xiaohe
+  server: 37.139.40.128
+  port: 443
+  udp: true
+  type: vless
+  uuid: ffa07fbb-a027-40ce-a857-a73a1c2ead8b
+  tls: true
+  servername: notes128.gazette.help
+  skip-cert-verify: false
+  client-fingerprint: qq
+  network: ws
+  ws-opts:
+    path: /api/notes/v128-fi
+    headers:
+      Host: notes128.gazette.help
 proxy-groups:
 - name: PROXIES
   type: select
