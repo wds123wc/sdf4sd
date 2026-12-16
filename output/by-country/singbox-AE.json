@@ -43,6 +43,27 @@
     {
       "type": "vless",
       "tag": "🇦🇪 阿联酋 (UAE) 04 - xiaohe",
+      "server": "31.58.212.162",
+      "server_port": 443,
+      "uuid": "95967c4e-f3ed-441c-b593-1b1e70f6154a",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "eng.milas.top",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "DoZSKLwNQjogQMlE7oEEuB8TqpNa-umXzG-2Q6dTTEY",
+          "short_id": "4fa44664f6a566d3"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇦🇪 阿联酋 (UAE) 05 - xiaohe",
       "server": "217.60.132.11",
       "server_port": 443,
       "uuid": "95967c4e-f3ed-441c-b593-1b1e70f6154a",
@@ -63,10 +84,10 @@
     },
     {
       "type": "vless",
-      "tag": "🇦🇪 阿联酋 (UAE) 05 - xiaohe",
-      "server": "94.183.167.132",
+      "tag": "🇦🇪 阿联酋 (UAE) 06 - xiaohe",
+      "server": "pl.onlysima.com",
       "server_port": 443,
-      "uuid": "d3fa843e-dcde-4759-9bd6-15db448a8edb",
+      "uuid": "5bd05714-568b-49de-a279-e5738c08e7e1",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
@@ -79,20 +100,6 @@
           "enabled": true,
           "public_key": "avhpG5sM0XxJoIqlU1HFjeS7RmlDUkJ0ctjotrfWuhE",
           "short_id": ""
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🇦🇪 阿联酋 (UAE) 06 - xiaohe",
-      "server": "84.235.244.108",
-      "server_port": 22573,
-      "uuid": "39947382-3212-41c9-bc3a-589574ac8b23",
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "uae.unixzone.us"
         }
       }
     },
