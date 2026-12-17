@@ -5,8 +5,8 @@
   "outbounds": [
     {
       "type": "vmess",
-      "tag": "🇨🇴 哥伦比亚 (Colombia) 01 - xiaohe",
-      "server": "78.105.114.15",
+      "tag": "🇳🇵 尼泊尔 (Nepal) 01 - xiaohe",
+      "server": "147.136.86.6",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -21,14 +21,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇨🇴 哥伦比亚 (Colombia) 01 - xiaohe"
+        "🇳🇵 尼泊尔 (Nepal) 01 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇨🇴 哥伦比亚 (Colombia) 01 - xiaohe"
+        "🇳🇵 尼泊尔 (Nepal) 01 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
