@@ -15,7 +15,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
@@ -25,27 +25,36 @@
       }
     },
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇱🇹 立陶宛 (Lithuania) 02 - xiaohe",
-      "server": "4a5b77g.lt2.hopnode.icu",
-      "server_port": 443,
-      "uuid": "878ef920-0cc1-4d5d-aaaf-fe90b9f1a1ed",
+      "server": "87.86.208.15",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
       "tls": {
         "enabled": true,
-        "server_name": "4a5b77g.lt2.hopnode.icu",
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🇱🇹 立陶宛 (Lithuania) 03 - xiaohe",
+      "server": "45.15.179.54",
+      "server_port": 443,
+      "uuid": "891f0db1-7a8c-40b5-9c47-39f540e12c64",
+      "tls": {
+        "enabled": true,
+        "server_name": "bdc5a0t.lt4.h1clayd.click",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
-          "public_key": "9xYwAcECgoarIUROUQfchU4uPC6a0_kyIJIbFWkFv38",
-          "short_id": "f3ce76012350ee61"
+          "public_key": "I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo",
+          "short_id": "0b7a02ad3ef5b4e3"
         }
-      },
-      "transport": {
-        "type": "grpc",
-        "service_name": "5d370734886d"
       }
     },
     {
@@ -54,7 +63,8 @@
       "outbounds": [
         "auto",
         "🇱🇹 立陶宛 (Lithuania) 01 - xiaohe",
-        "🇱🇹 立陶宛 (Lithuania) 02 - xiaohe"
+        "🇱🇹 立陶宛 (Lithuania) 02 - xiaohe",
+        "🇱🇹 立陶宛 (Lithuania) 03 - xiaohe"
       ]
     },
     {
@@ -62,7 +72,8 @@
       "tag": "auto",
       "outbounds": [
         "🇱🇹 立陶宛 (Lithuania) 01 - xiaohe",
-        "🇱🇹 立陶宛 (Lithuania) 02 - xiaohe"
+        "🇱🇹 立陶宛 (Lithuania) 02 - xiaohe",
+        "🇱🇹 立陶宛 (Lithuania) 03 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
