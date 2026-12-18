@@ -6,7 +6,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇦🇹 奥地利 (Austria) 01 - xiaohe",
-      "server": "154.47.19.43",
+      "server": "82.110.60.9",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -14,7 +14,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇦🇹 奥地利 (Austria) 02 - xiaohe",
-      "server": "82.110.60.9",
+      "server": "154.47.19.43",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -30,8 +30,8 @@
     {
       "type": "vmess",
       "tag": "🇦🇹 奥地利 (Austria) 04 - xiaohe",
-      "server": "95.177.87.46",
-      "server_port": 1270,
+      "server": "154.47.19.45",
+      "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -56,8 +56,8 @@
     {
       "type": "vmess",
       "tag": "🇦🇹 奥地利 (Austria) 06 - xiaohe",
-      "server": "154.47.19.45",
-      "server_port": 11371,
+      "server": "95.177.87.46",
+      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
