@@ -40,7 +40,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇱🇻 拉脱维亚 (Latvia) 04 - xiaohe
-  server: 82.24.145.46
+  server: 82.24.145.222
   port: 443
   udp: true
   type: vless
@@ -50,7 +50,7 @@ proxies:
     public-key: 7EdAyo2noqBOpvAUkbE8mhYDHUzSmO_d0_tI5VpWbDw
     short-id: 0b33dbeefa773325
   servername: e842det.lv1.hopnode.icu
-  client-fingerprint: chrome
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
