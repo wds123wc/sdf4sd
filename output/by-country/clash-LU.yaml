@@ -36,7 +36,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇱🇺 卢森堡 (Luxembourg) 04 - xiaohe
-  server: 158.173.198.15
+  server: 158.173.198.6
   port: 11371
   udp: true
   type: vmess
@@ -57,17 +57,6 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇱🇺 卢森堡 (Luxembourg) 06 - xiaohe
-  server: 158.173.198.6
-  port: 11371
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
@@ -78,7 +67,6 @@ proxy-groups:
   - 🇱🇺 卢森堡 (Luxembourg) 03 - xiaohe
   - 🇱🇺 卢森堡 (Luxembourg) 04 - xiaohe
   - 🇱🇺 卢森堡 (Luxembourg) 05 - xiaohe
-  - 🇱🇺 卢森堡 (Luxembourg) 06 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -89,6 +77,5 @@ proxy-groups:
   - 🇱🇺 卢森堡 (Luxembourg) 03 - xiaohe
   - 🇱🇺 卢森堡 (Luxembourg) 04 - xiaohe
   - 🇱🇺 卢森堡 (Luxembourg) 05 - xiaohe
-  - 🇱🇺 卢森堡 (Luxembourg) 06 - xiaohe
 rules:
 - MATCH,PROXIES
