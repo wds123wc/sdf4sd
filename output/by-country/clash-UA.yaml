@@ -5,13 +5,16 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇺🇦 乌克兰 (Ukraine) 01 - xiaohe
-  server: 152.175.12.244
-  port: 55619
+  server: 178.94.237.8
+  port: 1270
   udp: true
-  type: trojan
-  password: e9f9014a-5c7e-4110-92bf-3823df3d1398
-  sni: www.biliimg.com
-  skip-cert-verify: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 proxy-groups:
 - name: PROXIES
   type: select
