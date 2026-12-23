@@ -22,6 +22,19 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇨🇿 捷克 (Czech) 03 - xiaohe
+  server: 189.74.118.19
+  port: 443
+  udp: true
+  type: vless
+  uuid: 7b874035-5cb5-4942-9998-5789ff17462e
+  tls: true
+  servername: api.visteno.site
+  skip-cert-verify: false
+  client-fingerprint: chrome
+  network: grpc
+  grpc-opts:
+    grpc-service-name: r7Kp4mN9tQ2v
 proxy-groups:
 - name: PROXIES
   type: select
@@ -29,6 +42,7 @@ proxy-groups:
   - AUTO
   - 🇨🇿 捷克 (Czech) 01 - xiaohe
   - 🇨🇿 捷克 (Czech) 02 - xiaohe
+  - 🇨🇿 捷克 (Czech) 03 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -36,5 +50,6 @@ proxy-groups:
   proxies:
   - 🇨🇿 捷克 (Czech) 01 - xiaohe
   - 🇨🇿 捷克 (Czech) 02 - xiaohe
+  - 🇨🇿 捷克 (Czech) 03 - xiaohe
 rules:
 - MATCH,PROXIES
