@@ -34,7 +34,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇿🇦 南非 (South Africa) 04 - xiaohe
-  server: 217.217.207.15
+  server: 217.217.207.6
   port: 11371
   udp: true
   type: vmess
@@ -45,7 +45,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇿🇦 南非 (South Africa) 05 - xiaohe
-  server: 217.217.207.6
+  server: 217.217.207.15
   port: 11371
   udp: true
   type: vmess
