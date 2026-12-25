@@ -30,7 +30,7 @@
     {
       "type": "vless",
       "tag": "🇲🇽 墨西哥 (Mexico) 04 - xiaohe",
-      "server": "151.242.20.34",
+      "server": "151.242.20.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -51,7 +51,7 @@
     {
       "type": "vmess",
       "tag": "🇲🇽 墨西哥 (Mexico) 05 - xiaohe",
-      "server": "151.242.20.15",
+      "server": "151.242.20.6",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -64,33 +64,7 @@
     {
       "type": "vmess",
       "tag": "🇲🇽 墨西哥 (Mexico) 06 - xiaohe",
-      "server": "151.242.20.33",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇲🇽 墨西哥 (Mexico) 07 - xiaohe",
-      "server": "151.242.20.24",
-      "server_port": 11371,
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
-      "security": "auto",
-      "tls": {
-        "enabled": true,
-        "server_name": "xmfhlpy.com",
-        "insecure": false
-      }
-    },
-    {
-      "type": "vmess",
-      "tag": "🇲🇽 墨西哥 (Mexico) 08 - xiaohe",
-      "server": "151.242.20.8",
+      "server": "151.242.20.17",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -110,9 +84,7 @@
         "🇲🇽 墨西哥 (Mexico) 03 - xiaohe",
         "🇲🇽 墨西哥 (Mexico) 04 - xiaohe",
         "🇲🇽 墨西哥 (Mexico) 05 - xiaohe",
-        "🇲🇽 墨西哥 (Mexico) 06 - xiaohe",
-        "🇲🇽 墨西哥 (Mexico) 07 - xiaohe",
-        "🇲🇽 墨西哥 (Mexico) 08 - xiaohe"
+        "🇲🇽 墨西哥 (Mexico) 06 - xiaohe"
       ]
     },
     {
@@ -124,9 +96,7 @@
         "🇲🇽 墨西哥 (Mexico) 03 - xiaohe",
         "🇲🇽 墨西哥 (Mexico) 04 - xiaohe",
         "🇲🇽 墨西哥 (Mexico) 05 - xiaohe",
-        "🇲🇽 墨西哥 (Mexico) 06 - xiaohe",
-        "🇲🇽 墨西哥 (Mexico) 07 - xiaohe",
-        "🇲🇽 墨西哥 (Mexico) 08 - xiaohe"
+        "🇲🇽 墨西哥 (Mexico) 06 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },

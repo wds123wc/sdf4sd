@@ -5,7 +5,7 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇧🇩 孟加拉 (Bangladesh) 01 - xiaohe
-  server: 155.117.215.18
+  server: 155.117.215.9
   port: 19999
   udp: true
   type: ss
