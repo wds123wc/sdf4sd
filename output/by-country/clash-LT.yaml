@@ -5,16 +5,18 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇱🇹 立陶宛 (Lithuania) 01 - xiaohe
-  server: 87.86.208.15
-  port: 11371
+  server: 84.32.215.27
+  port: 443
   udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  type: vless
+  uuid: a5d47cbf-5cc7-4054-a4af-9db90eb080f1
+  flow: xtls-rprx-vision
   tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
+  reality-opts:
+    public-key: U7HBZ8z_lEujP46JoRz5YmA_iKLd4Gx3TP3nG5LV7VQ
+    short-id: 8cb4b6e9719e
+  servername: lt.bvps.cloud
+  client-fingerprint: firefox
 - name: 🇱🇹 立陶宛 (Lithuania) 02 - xiaohe
   server: 84.32.215.40
   port: 443
@@ -29,19 +31,6 @@ proxies:
   servername: ltnew.aether-runet.top
   client-fingerprint: chrome
 - name: 🇱🇹 立陶宛 (Lithuania) 03 - xiaohe
-  server: 84.32.215.27
-  port: 443
-  udp: true
-  type: vless
-  uuid: a5d47cbf-5cc7-4054-a4af-9db90eb080f1
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: U7HBZ8z_lEujP46JoRz5YmA_iKLd4Gx3TP3nG5LV7VQ
-    short-id: 8cb4b6e9719e
-  servername: lt.bvps.cloud
-  client-fingerprint: firefox
-- name: 🇱🇹 立陶宛 (Lithuania) 04 - xiaohe
   server: 84.32.214.162
   port: 443
   udp: true
@@ -51,8 +40,8 @@ proxies:
   tls: true
   servername: app.streamru19.net
   skip-cert-verify: false
-  client-fingerprint: firefox
-- name: 🇱🇹 立陶宛 (Lithuania) 05 - xiaohe
+  client-fingerprint: chrome
+- name: 🇱🇹 立陶宛 (Lithuania) 04 - xiaohe
   server: 93.115.24.245
   port: 443
   udp: true
@@ -73,7 +62,6 @@ proxy-groups:
   - 🇱🇹 立陶宛 (Lithuania) 02 - xiaohe
   - 🇱🇹 立陶宛 (Lithuania) 03 - xiaohe
   - 🇱🇹 立陶宛 (Lithuania) 04 - xiaohe
-  - 🇱🇹 立陶宛 (Lithuania) 05 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -83,6 +71,5 @@ proxy-groups:
   - 🇱🇹 立陶宛 (Lithuania) 02 - xiaohe
   - 🇱🇹 立陶宛 (Lithuania) 03 - xiaohe
   - 🇱🇹 立陶宛 (Lithuania) 04 - xiaohe
-  - 🇱🇹 立陶宛 (Lithuania) 05 - xiaohe
 rules:
 - MATCH,PROXIES
