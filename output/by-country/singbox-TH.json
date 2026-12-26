@@ -6,8 +6,8 @@
     {
       "type": "vmess",
       "tag": "🇹🇭 泰国 (Thailand) 01 - xiaohe",
-      "server": "82.110.49.15",
-      "server_port": 11371,
+      "server": "82.110.49.17",
+      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -19,7 +19,7 @@
     {
       "type": "vless",
       "tag": "🇹🇭 泰国 (Thailand) 02 - xiaohe",
-      "server": "82.110.49.16",
+      "server": "82.110.49.7",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -40,8 +40,8 @@
     {
       "type": "vmess",
       "tag": "🇹🇭 泰国 (Thailand) 03 - xiaohe",
-      "server": "82.110.49.17",
-      "server_port": 1270,
+      "server": "82.110.49.15",
+      "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -53,20 +53,21 @@
     {
       "type": "vless",
       "tag": "🇹🇭 泰国 (Thailand) 04 - xiaohe",
-      "server": "119.59.98.52",
-      "server_port": 443,
-      "uuid": "64f1b1f0-6544-41c0-9ebf-c57997383b63",
+      "server": "82.110.49.16",
+      "server_port": 52014,
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "www.cloudflare.com",
+        "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "random"
         },
         "reality": {
           "enabled": true,
-          "public_key": "bmQbCKcwi4TgSEPMOd9q0mcsvHc50R9NS3IHpHJyq3A",
-          "short_id": "a6d88500078b6e0e"
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
         }
       }
     },
@@ -99,17 +100,15 @@
       }
     },
     {
-      "type": "vless",
+      "type": "vmess",
       "tag": "🇹🇭 泰国 (Thailand) 07 - xiaohe",
-      "server": "aisplay.ais.co.th",
-      "server_port": 80,
-      "uuid": "32fd1872-8ab2-44b8-ea16-183924347c12",
+      "server": "8.213.195.38",
+      "server_port": 31674,
+      "uuid": "59cb4547-90df-4a42-80a9-f610d15b0323",
+      "security": "auto",
       "transport": {
         "type": "ws",
-        "path": "/hag",
-        "headers": {
-          "Host": "dqui7e5fwurxg.cloudfront.net"
-        }
+        "path": "/111"
       }
     },
     {

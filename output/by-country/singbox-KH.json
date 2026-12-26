@@ -52,7 +52,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
@@ -64,8 +64,8 @@
     {
       "type": "vmess",
       "tag": "🇰🇭 柬埔寨 (Cambodia) 05 - xiaohe",
-      "server": "164.37.216.17",
-      "server_port": 1270,
+      "server": "164.37.216.15",
+      "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
@@ -77,8 +77,8 @@
     {
       "type": "vmess",
       "tag": "🇰🇭 柬埔寨 (Cambodia) 06 - xiaohe",
-      "server": "164.37.216.15",
-      "server_port": 11371,
+      "server": "164.37.216.17",
+      "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
       "tls": {
