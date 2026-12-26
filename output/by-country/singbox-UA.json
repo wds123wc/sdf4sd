@@ -14,7 +14,7 @@
     {
       "type": "vless",
       "tag": "🇺🇦 乌克兰 (Ukraine) 02 - xiaohe",
-      "server": "178.93.231.16",
+      "server": "178.93.231.7",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -35,7 +35,7 @@
     {
       "type": "vless",
       "tag": "🇺🇦 乌克兰 (Ukraine) 03 - xiaohe",
-      "server": "178.93.231.7",
+      "server": "178.93.231.16",
       "server_port": 52014,
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
       "flow": "xtls-rprx-vision",
@@ -44,7 +44,7 @@
         "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "chrome"
         },
         "reality": {
           "enabled": true,
@@ -54,8 +54,21 @@
       }
     },
     {
-      "type": "shadowsocks",
+      "type": "vmess",
       "tag": "🇺🇦 乌克兰 (Ukraine) 04 - xiaohe",
+      "server": "178.94.237.6",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇺🇦 乌克兰 (Ukraine) 05 - xiaohe",
       "server": "194.38.23.137",
       "server_port": 51348,
       "method": "chacha20-ietf-poly1305",
@@ -69,7 +82,8 @@
         "🇺🇦 乌克兰 (Ukraine) 01 - xiaohe",
         "🇺🇦 乌克兰 (Ukraine) 02 - xiaohe",
         "🇺🇦 乌克兰 (Ukraine) 03 - xiaohe",
-        "🇺🇦 乌克兰 (Ukraine) 04 - xiaohe"
+        "🇺🇦 乌克兰 (Ukraine) 04 - xiaohe",
+        "🇺🇦 乌克兰 (Ukraine) 05 - xiaohe"
       ]
     },
     {
@@ -79,7 +93,8 @@
         "🇺🇦 乌克兰 (Ukraine) 01 - xiaohe",
         "🇺🇦 乌克兰 (Ukraine) 02 - xiaohe",
         "🇺🇦 乌克兰 (Ukraine) 03 - xiaohe",
-        "🇺🇦 乌克兰 (Ukraine) 04 - xiaohe"
+        "🇺🇦 乌克兰 (Ukraine) 04 - xiaohe",
+        "🇺🇦 乌克兰 (Ukraine) 05 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
