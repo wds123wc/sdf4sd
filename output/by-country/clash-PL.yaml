@@ -41,33 +41,17 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇵🇱 波兰 (Poland) 05 - xiaohe
-  server: 54.37.131.126
-  port: 80
-  udp: true
-  type: vmess
-  uuid: d6f852a4-7eee-4d79-bca6-824e52193ba1
-  alterId: 0
-  cipher: auto
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: google.whatsapp.snapp.torob.basalam.hesanid8.ir.
-- name: 🇵🇱 波兰 (Poland) 06 - xiaohe
-  server: 188.132.174.143
+  server: 109.66.98.170
   port: 443
   udp: true
   type: vless
-  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  uuid: d667b167-9fb1-46b9-a1fc-0893028bc8da
   tls: true
   reality-opts:
-    public-key: TYZ5XAp6nBsEM8Y0T5uVU47LW3f-lV2X6SPAXDfqX2E
-    short-id: 943707aa6d8f9300
-  servername: dc56f0g.pl6.hopnode.icu
-  client-fingerprint: edge
-  network: grpc
-  grpc-opts:
-    grpc-service-name: f285e2f0f29d
+    public-key: pEyJlQvRSBJYTJDa04wUUE2lxhaQ-RS-tsjKCw8Jjl8
+    short-id: 3fa7061ba75a8305
+  servername: 6bab49t.pl4.fernpath.top
+  client-fingerprint: firefox
 proxy-groups:
 - name: PROXIES
   type: select
@@ -78,7 +62,6 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 03 - xiaohe
   - 🇵🇱 波兰 (Poland) 04 - xiaohe
   - 🇵🇱 波兰 (Poland) 05 - xiaohe
-  - 🇵🇱 波兰 (Poland) 06 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -89,6 +72,5 @@ proxy-groups:
   - 🇵🇱 波兰 (Poland) 03 - xiaohe
   - 🇵🇱 波兰 (Poland) 04 - xiaohe
   - 🇵🇱 波兰 (Poland) 05 - xiaohe
-  - 🇵🇱 波兰 (Poland) 06 - xiaohe
 rules:
 - MATCH,PROXIES

@@ -19,7 +19,7 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇦🇺 澳大利亚 (Australia) 03 - xiaohe
-  server: 158.173.18.8
+  server: 158.173.18.208
   port: 1270
   udp: true
   type: vmess
@@ -48,6 +48,8 @@ proxies:
   network: ws
   ws-opts:
     path: /
+    headers:
+      Host: 203.57.51.177
 proxy-groups:
 - name: PROXIES
   type: select
