@@ -38,17 +38,6 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
 - name: 🇺🇦 乌克兰 (Ukraine) 04 - xiaohe
-  server: 178.93.231.8
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇺🇦 乌克兰 (Ukraine) 05 - xiaohe
   server: 178.94.237.8
   port: 1270
   udp: true
@@ -59,6 +48,13 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
+- name: 🇺🇦 乌克兰 (Ukraine) 05 - xiaohe
+  server: 194.38.23.137
+  port: 51348
+  udp: true
+  type: ss
+  cipher: chacha20-ietf-poly1305
+  password: QYJcu51mjvGy20DYyGj9RPWcXKw0FNYTDWNU3e
 proxy-groups:
 - name: PROXIES
   type: select
