@@ -6,14 +6,6 @@
     {
       "type": "shadowsocks",
       "tag": "🇧🇷 巴西 (Brazil) 01 - xiaohe",
-      "server": "103.14.27.239",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇧🇷 巴西 (Brazil) 02 - xiaohe",
       "server": "103.14.27.29",
       "server_port": 19999,
       "method": "aes-256-gcm",
@@ -21,23 +13,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇧🇷 巴西 (Brazil) 03 - xiaohe",
-      "server": "103.14.27.77",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇧🇷 巴西 (Brazil) 04 - xiaohe",
-      "server": "151.244.213.27",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
-    },
-    {
-      "type": "shadowsocks",
-      "tag": "🇧🇷 巴西 (Brazil) 05 - xiaohe",
+      "tag": "🇧🇷 巴西 (Brazil) 02 - xiaohe",
       "server": "151.244.213.45",
       "server_port": 19999,
       "method": "aes-256-gcm",
@@ -45,7 +21,23 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇧🇷 巴西 (Brazil) 06 - xiaohe",
+      "tag": "🇧🇷 巴西 (Brazil) 03 - xiaohe",
+      "server": "151.244.213.27",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇧🇷 巴西 (Brazil) 04 - xiaohe",
+      "server": "103.14.27.239",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "shadowsocks",
+      "tag": "🇧🇷 巴西 (Brazil) 05 - xiaohe",
       "server": "151.244.213.54",
       "server_port": 19999,
       "method": "aes-256-gcm",
@@ -53,7 +45,7 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇧🇷 巴西 (Brazil) 07 - xiaohe",
+      "tag": "🇧🇷 巴西 (Brazil) 06 - xiaohe",
       "server": "151.244.213.9",
       "server_port": 19999,
       "method": "aes-256-gcm",
@@ -61,15 +53,44 @@
     },
     {
       "type": "shadowsocks",
-      "tag": "🇧🇷 巴西 (Brazil) 08 - xiaohe",
+      "tag": "🇧🇷 巴西 (Brazil) 07 - xiaohe",
       "server": "151.244.213.36",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "vmess",
+      "type": "shadowsocks",
+      "tag": "🇧🇷 巴西 (Brazil) 08 - xiaohe",
+      "server": "103.14.27.77",
+      "server_port": 19999,
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "vless",
       "tag": "🇧🇷 巴西 (Brazil) 09 - xiaohe",
+      "server": "140.99.164.184",
+      "server_port": 443,
+      "uuid": "0a769f28-2789-49bf-97ce-e7d6bb736577",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.ubuntu.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "4EvWElXORymcSnAccMgLPWP3NJBhR9DQpTi3bfsUSk8",
+          "short_id": "d99d912db48510d1"
+        }
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇧🇷 巴西 (Brazil) 10 - xiaohe",
       "server": "103.14.27.207",
       "server_port": 1270,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
@@ -81,8 +102,47 @@
       }
     },
     {
+      "type": "vmess",
+      "tag": "🇧🇷 巴西 (Brazil) 11 - xiaohe",
+      "server": "151.244.213.33",
+      "server_port": 11371,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇧🇷 巴西 (Brazil) 12 - xiaohe",
+      "server": "151.244.213.17",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
+      "type": "vmess",
+      "tag": "🇧🇷 巴西 (Brazil) 13 - xiaohe",
+      "server": "103.88.232.55",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
+    },
+    {
       "type": "vless",
-      "tag": "🇧🇷 巴西 (Brazil) 10 - xiaohe",
+      "tag": "🇧🇷 巴西 (Brazil) 14 - xiaohe",
       "server": "151.243.137.69",
       "server_port": 443,
       "uuid": "93cd0a98-d0f4-4d4b-87af-e026bdf3d131",
@@ -102,18 +162,6 @@
       }
     },
     {
-      "type": "hysteria2",
-      "tag": "🇧🇷 巴西 (Brazil) 11 - xiaohe",
-      "server": "134.65.224.86",
-      "server_port": 33000,
-      "password": "21a94b87-449a-4542-8537-af5f97599d5b",
-      "tls": {
-        "enabled": true,
-        "server_name": "hy1.kipfel.dev",
-        "insecure": false
-      }
-    },
-    {
       "type": "selector",
       "tag": "select",
       "outbounds": [
@@ -128,7 +176,10 @@
         "🇧🇷 巴西 (Brazil) 08 - xiaohe",
         "🇧🇷 巴西 (Brazil) 09 - xiaohe",
         "🇧🇷 巴西 (Brazil) 10 - xiaohe",
-        "🇧🇷 巴西 (Brazil) 11 - xiaohe"
+        "🇧🇷 巴西 (Brazil) 11 - xiaohe",
+        "🇧🇷 巴西 (Brazil) 12 - xiaohe",
+        "🇧🇷 巴西 (Brazil) 13 - xiaohe",
+        "🇧🇷 巴西 (Brazil) 14 - xiaohe"
       ]
     },
     {
@@ -145,7 +196,10 @@
         "🇧🇷 巴西 (Brazil) 08 - xiaohe",
         "🇧🇷 巴西 (Brazil) 09 - xiaohe",
         "🇧🇷 巴西 (Brazil) 10 - xiaohe",
-        "🇧🇷 巴西 (Brazil) 11 - xiaohe"
+        "🇧🇷 巴西 (Brazil) 11 - xiaohe",
+        "🇧🇷 巴西 (Brazil) 12 - xiaohe",
+        "🇧🇷 巴西 (Brazil) 13 - xiaohe",
+        "🇧🇷 巴西 (Brazil) 14 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
