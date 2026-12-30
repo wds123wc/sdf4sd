@@ -5,6 +5,17 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇹🇭 泰国 (Thailand) 01 - xiaohe
+  server: 82.110.49.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇹🇭 泰国 (Thailand) 02 - xiaohe
   server: 82.110.49.7
   port: 52014
   udp: true
@@ -17,7 +28,7 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇹🇭 泰国 (Thailand) 02 - xiaohe
+- name: 🇹🇭 泰国 (Thailand) 03 - xiaohe
   server: 82.110.49.16
   port: 52014
   udp: true
@@ -30,17 +41,6 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇹🇭 泰国 (Thailand) 03 - xiaohe
-  server: 82.110.49.17
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
 - name: 🇹🇭 泰国 (Thailand) 04 - xiaohe
   server: 82.110.49.6
   port: 11371
@@ -53,8 +53,8 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇹🇭 泰国 (Thailand) 05 - xiaohe
-  server: 82.110.49.15
-  port: 11371
+  server: 82.110.49.17
+  port: 1270
   udp: true
   type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -74,7 +74,7 @@ proxies:
     public-key: bmQbCKcwi4TgSEPMOd9q0mcsvHc50R9NS3IHpHJyq3A
     short-id: a6d88500078b6e0e
   servername: www.cloudflare.com
-  client-fingerprint: firefox
+  client-fingerprint: chrome
 - name: 🇹🇭 泰国 (Thailand) 07 - xiaohe
   server: aisplay.ais.co.th
   port: 80
@@ -99,6 +99,17 @@ proxies:
     short-id: 4cb9141a44121f49
   servername: www.ubuntu.com
   client-fingerprint: random
+- name: 🇹🇭 泰国 (Thailand) 09 - xiaohe
+  server: 8.213.195.38
+  port: 31674
+  udp: true
+  type: vmess
+  uuid: 59cb4547-90df-4a42-80a9-f610d15b0323
+  alterId: 0
+  cipher: auto
+  network: ws
+  ws-opts:
+    path: /111
 proxy-groups:
 - name: PROXIES
   type: select
@@ -112,6 +123,7 @@ proxy-groups:
   - 🇹🇭 泰国 (Thailand) 06 - xiaohe
   - 🇹🇭 泰国 (Thailand) 07 - xiaohe
   - 🇹🇭 泰国 (Thailand) 08 - xiaohe
+  - 🇹🇭 泰国 (Thailand) 09 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -125,5 +137,6 @@ proxy-groups:
   - 🇹🇭 泰国 (Thailand) 06 - xiaohe
   - 🇹🇭 泰国 (Thailand) 07 - xiaohe
   - 🇹🇭 泰国 (Thailand) 08 - xiaohe
+  - 🇹🇭 泰国 (Thailand) 09 - xiaohe
 rules:
 - MATCH,PROXIES

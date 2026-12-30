@@ -32,6 +32,17 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: chrome
 - name: 🇺🇦 乌克兰 (Ukraine) 04 - xiaohe
+  server: 178.93.231.6
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇺🇦 乌克兰 (Ukraine) 05 - xiaohe
   server: 178.93.231.16
   port: 52014
   udp: true
@@ -44,7 +55,7 @@ proxies:
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
   client-fingerprint: random
-- name: 🇺🇦 乌克兰 (Ukraine) 05 - xiaohe
+- name: 🇺🇦 乌克兰 (Ukraine) 06 - xiaohe
   server: 178.93.231.8
   port: 1270
   udp: true
@@ -55,7 +66,7 @@ proxies:
   tls: true
   servername: xmfhlpy.com
   skip-cert-verify: false
-- name: 🇺🇦 乌克兰 (Ukraine) 06 - xiaohe
+- name: 🇺🇦 乌克兰 (Ukraine) 07 - xiaohe
   server: 178.94.237.8
   port: 1270
   udp: true
@@ -77,6 +88,7 @@ proxy-groups:
   - 🇺🇦 乌克兰 (Ukraine) 04 - xiaohe
   - 🇺🇦 乌克兰 (Ukraine) 05 - xiaohe
   - 🇺🇦 乌克兰 (Ukraine) 06 - xiaohe
+  - 🇺🇦 乌克兰 (Ukraine) 07 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -88,5 +100,6 @@ proxy-groups:
   - 🇺🇦 乌克兰 (Ukraine) 04 - xiaohe
   - 🇺🇦 乌克兰 (Ukraine) 05 - xiaohe
   - 🇺🇦 乌克兰 (Ukraine) 06 - xiaohe
+  - 🇺🇦 乌克兰 (Ukraine) 07 - xiaohe
 rules:
 - MATCH,PROXIES
