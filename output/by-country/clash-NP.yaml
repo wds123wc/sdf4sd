@@ -30,7 +30,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇳🇵 尼泊尔 (Nepal) 04 - xiaohe
-  server: 147.136.86.16
+  server: 147.136.86.7
   port: 52014
   udp: true
   type: vless
@@ -41,9 +41,9 @@ proxies:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
   servername: cloudflare.com
-  client-fingerprint: chrome
+  client-fingerprint: firefox
 - name: 🇳🇵 尼泊尔 (Nepal) 05 - xiaohe
-  server: 147.136.86.7
+  server: 147.136.86.16
   port: 52014
   udp: true
   type: vless

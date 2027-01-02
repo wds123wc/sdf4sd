@@ -12,6 +12,17 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇮🇪 爱尔兰 (Ireland) 02 - xiaohe
+  server: 151.245.149.8
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇮🇪 爱尔兰 (Ireland) 03 - xiaohe
   server: 149.33.28.231
   port: 443
   udp: true
@@ -24,8 +35,8 @@ proxies:
     short-id: 6a6680c01e3f601a
   servername: www.ubuntu.com
   client-fingerprint: firefox
-- name: 🇮🇪 爱尔兰 (Ireland) 03 - xiaohe
-  server: aws23-5f99.ir-learn.com
+- name: 🇮🇪 爱尔兰 (Ireland) 04 - xiaohe
+  server: 34.255.236.200
   port: 443
   udp: true
   type: vless
@@ -37,17 +48,6 @@ proxies:
   network: ws
   ws-opts:
     path: /Cpanel/Api/Logs/key=zeycbuposcufu3uki6vctw6uicg7idwpngkik274sbbbs2jbrfsxp5mg3kp4txzu
-- name: 🇮🇪 爱尔兰 (Ireland) 04 - xiaohe
-  server: 151.245.149.8
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
 - name: 🇮🇪 爱尔兰 (Ireland) 05 - xiaohe
   server: 3.10.88.113
   port: 443
