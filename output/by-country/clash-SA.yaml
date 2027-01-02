@@ -5,16 +5,16 @@ mode: rule
 log-level: info
 proxies:
 - name: 🇸🇦 沙特 (Saudi Arabia) 01 - xiaohe
-  server: 130.94.120.81
+  server: 185.253.118.245
   port: 443
   udp: true
   type: vless
-  uuid: 02889acc-ec94-4529-bb57-1ea9c0c82d92
+  uuid: a08a6704-b6c0-4893-bdf2-da13f935e58f
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
-    public-key: H9m_8VF9PWF2NTCNCJT38h3zFB5rj0rC33NI56UVQ2w
-    short-id: bab903504066c4ca
+    public-key: kZW07oEpyKVyNC17AFRYRxpBNMIl4dvg0cke2jWVdmw
+    short-id: cd62f7ddf72a2dcc
   servername: www.ubuntu.com
   client-fingerprint: chrome
 - name: 🇸🇦 沙特 (Saudi Arabia) 02 - xiaohe
@@ -30,6 +30,19 @@ proxies:
     short-id: e268aaad66c7383e
   servername: www.ubuntu.com
   client-fingerprint: chrome
+- name: 🇸🇦 沙特 (Saudi Arabia) 03 - xiaohe
+  server: 130.94.120.81
+  port: 443
+  udp: true
+  type: vless
+  uuid: 02889acc-ec94-4529-bb57-1ea9c0c82d92
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: H9m_8VF9PWF2NTCNCJT38h3zFB5rj0rC33NI56UVQ2w
+    short-id: bab903504066c4ca
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: PROXIES
   type: select
@@ -37,6 +50,7 @@ proxy-groups:
   - AUTO
   - 🇸🇦 沙特 (Saudi Arabia) 01 - xiaohe
   - 🇸🇦 沙特 (Saudi Arabia) 02 - xiaohe
+  - 🇸🇦 沙特 (Saudi Arabia) 03 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -44,5 +58,6 @@ proxy-groups:
   proxies:
   - 🇸🇦 沙特 (Saudi Arabia) 01 - xiaohe
   - 🇸🇦 沙特 (Saudi Arabia) 02 - xiaohe
+  - 🇸🇦 沙特 (Saudi Arabia) 03 - xiaohe
 rules:
 - MATCH,PROXIES

@@ -16,7 +16,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇷🇸 塞尔维亚 (Serbia) 02 - xiaohe
-  server: 87.86.210.15
+  server: 87.86.210.6
   port: 11371
   udp: true
   type: vmess
@@ -27,7 +27,7 @@ proxies:
   servername: xmfhlpy.com
   skip-cert-verify: false
 - name: 🇷🇸 塞尔维亚 (Serbia) 03 - xiaohe
-  server: 87.86.210.6
+  server: 87.86.210.15
   port: 11371
   udp: true
   type: vmess

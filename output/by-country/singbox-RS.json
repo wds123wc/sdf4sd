@@ -19,7 +19,7 @@
     {
       "type": "vmess",
       "tag": "🇷🇸 塞尔维亚 (Serbia) 02 - xiaohe",
-      "server": "87.86.210.15",
+      "server": "87.86.210.6",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
@@ -32,7 +32,7 @@
     {
       "type": "vmess",
       "tag": "🇷🇸 塞尔维亚 (Serbia) 03 - xiaohe",
-      "server": "87.86.210.6",
+      "server": "87.86.210.15",
       "server_port": 11371,
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
       "security": "auto",
